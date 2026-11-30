@@ -100,17 +100,17 @@ def dummy(n: int = 7):
             torch.zeros(1, S.GRID_DYN_C + S.GRID_STATIC_C, S.GRID_ROWS, S.GRID_COLS), torch.zeros(1, d), torch.zeros(1, d))
 
 
-def load(path: str) -> tuple[Agent, bool]:
-    """The agent, and whether its checkpoint was trained with the scout slot."""
+def load(path: str) -> tuple[Agent, bool, bool]:
+    """The agent, whether its checkpoint was trained with the scout slot, and with the scout commit lock."""
     a = Agent()
-    sd = torch.load(path, map_location="cpu")["model"]
-    load_weights(a, sd)
-    return a.eval(), "scout_order.weight" in sd
+    ck = torch.load(path, map_location="cpu", weights_only=False)
+    load_weights(a, ck["model"])
+    return a.eval(), "scout_order.weight" in ck["model"], bool(ck.get("config", {}).get("scout_lock", 1))
 
 
 def export(ckpt: str, out: str) -> None:
     torch.backends.mha.set_fastpath_enabled(False)  # the fused encoder kernel has no ONNX export
-    a, scout = load(ckpt)
+    a, scout, lock = load(ckpt)
     scout = scout and S.LAYOUT in ("v3", "v4")
     Path(out).parent.mkdir(parents=True, exist_ok=True)
     args = dummy()
@@ -125,7 +125,7 @@ def export(ckpt: str, out: str) -> None:
     meta = {"checkpoint": ckpt, "layout": S.LAYOUT,
             "obsSchemaVersion": {"v2": 5, "v3": 7, "v4": 8}[S.LAYOUT],
             "actionSpaceVersion": {"v2": 7, "v3": 9 if scout else 8, "v4": 10}[S.LAYOUT], "hidden": 384,
-            "nOpp": a.n_opp, "scoutSlot": scout, "main": {"in": MAIN_IN, "out": main_out}, "tail": {"in": tail_in, "out": tail_out}}
+            "nOpp": a.n_opp, "scoutSlot": scout, "scoutLock": lock, "main": {"in": MAIN_IN, "out": main_out}, "tail": {"in": tail_in, "out": tail_out}}
     Path(f"{out}.json").write_text(json.dumps(meta, indent=1))
     print(f"wrote {out}.main.onnx, {out}.tail.onnx, {out}.json")
 

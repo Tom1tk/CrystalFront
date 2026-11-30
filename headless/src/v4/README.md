@@ -62,8 +62,11 @@ to the true globals. It is training only and never exported.
 `export_onnx.py` exports v4 with the same two graphs and input names (meta `layout: "v4"`, schema 8,
 action space 10). `neural.ts` here feeds 24 memory rows and 12 grid channels. Parity (random v4
 weights with the pool, memory and opponent feedback switched on, 4 games, 600 decisions):
-worst head log-prob |Δ| 7.2e-7. The server's `neuralBotPlayer.ts` accepts a v4 model in `models/beta`,
-but none is shipped.
+worst head log-prob |Δ| 7.2e-7. The server's `neuralBotPlayer.ts` accepts a v4 model in `models/beta`:
+since 0.9.17-ML beta Normal is r1-main cycle 2 and beta Hard r2-main cycle 2 (parity over 4 real games
+each: worst |Δ| 6.2e-5, tolerance 1e-4). Meta `scoutLock` (from the checkpoint's `scout_lock`, default
+true) says whether the scout slot's 50-tick commitment applies; r1 and r2 were trained without it, so the
+server and `neuralGame.ts` leave it off for them.
 
 ## Trainer hooks (S7)
 

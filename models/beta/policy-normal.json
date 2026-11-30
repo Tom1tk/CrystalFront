@@ -1,10 +1,12 @@
 {
- "checkpoint": "checkpoints/v2/b1-main/cycle_1.pt",
- "layout": "v3",
- "obsSchemaVersion": 7,
- "actionSpaceVersion": 8,
+ "checkpoint": "checkpoints/v2/r1-main/cycle_2.pt",
+ "layout": "v4",
+ "obsSchemaVersion": 8,
+ "actionSpaceVersion": 10,
  "hidden": 384,
- "nOpp": 110,
+ "nOpp": 166,
+ "scoutSlot": true,
+ "scoutLock": false,
  "main": {
   "in": [
    "globals",
@@ -29,7 +31,8 @@
    "econTarget",
    "group",
    "order",
-   "unit"
+   "unit",
+   "scoutOrder"
   ]
  },
  "tail": {
@@ -38,11 +41,14 @@
    "E",
    "order",
    "unit",
-   "unit_on"
+   "unit_on",
+   "scout_order"
   ],
   "out": [
    "target",
-   "ptr"
+   "ptr",
+   "scoutTarget",
+   "scoutPtr"
   ]
  }
 }

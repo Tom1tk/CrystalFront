@@ -13,11 +13,13 @@ describe.runIf(HAVE)("neural bots", () => {
   beforeAll(() => loadNeuralModels(ROOT), 60_000);
 
   it("picks the beta model for beta matches and the 0.9 model otherwise", () => {
-    expect(neuralModelFor("neural_hard", "beta")?.layout).toBe("v3");
+    expect(neuralModelFor("neural_hard", "beta")?.layout).toBe("v4");
     expect(neuralModelFor("neural_hard", "0.9")?.layout).toBe("v2");
     expect(neuralModelFor("neural_hard")?.layout).toBe("v2");
     expect(neuralModelFor("neural09_hard", "beta")?.layout).toBe("v2");
-    expect(neuralModelFor("neuralb_hard")?.layout).toBe("v3");
+    expect(neuralModelFor("neuralb_hard")?.layout).toBe("v4");
+    expect((neuralModelFor("neural_hard", "beta")?.model as { scoutLock?: boolean }).scoutLock).toBe(false); // r2: trained with --scout-lock 0
+    expect(neuralModelFor("neural_easy", "beta")?.layout).toBe("v3");
     expect(neuralModelFor("neural_bogus")).toBeNull();
   });
 

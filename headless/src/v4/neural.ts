@@ -35,16 +35,18 @@ export interface NeuralModel {
   nOpp: number;
   /** Trained with the scout slot: give its seat scout-slot masks. */
   scoutSlot: boolean;
+  /** The scout slot's 50-tick commitment (meta scoutLock; false for a checkpoint trained with --scout-lock 0). */
+  scoutLock: boolean;
 }
 
 /** Load `<prefix>.main.onnx`, `<prefix>.tail.onnx` and `<prefix>.json`. One model serves any number of matches. */
 export async function loadModel(prefix: string, name = prefix): Promise<NeuralModel> {
-  const meta = JSON.parse(readFileSync(`${prefix}.json`, "utf8")) as { hidden: number; nOpp: number; scoutSlot?: boolean };
+  const meta = JSON.parse(readFileSync(`${prefix}.json`, "utf8")) as { hidden: number; nOpp: number; scoutSlot?: boolean; scoutLock?: boolean };
   const opts: ort.InferenceSession.SessionOptions = { intraOpNumThreads: 1, interOpNumThreads: 1, graphOptimizationLevel: "all" };
   const [main, tail] = await Promise.all([
     ort.InferenceSession.create(`${prefix}.main.onnx`, opts), ort.InferenceSession.create(`${prefix}.tail.onnx`, opts),
   ]);
-  return { name, main, tail, hidden: meta.hidden, nOpp: meta.nOpp, scoutSlot: meta.scoutSlot === true };
+  return { name, main, tail, hidden: meta.hidden, nOpp: meta.nOpp, scoutSlot: meta.scoutSlot === true, scoutLock: meta.scoutLock !== false };
 }
 
 export interface Decision {

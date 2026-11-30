@@ -35,7 +35,7 @@ def given(action: dict) -> dict[str, torch.Tensor]:
 
 
 def run(ckpt: str, log: str, tol: float = TOL) -> int:
-    agent, _ = load(ckpt)
+    agent, _, _ = load(ckpt)
     worst, n, bad, games = 0.0, 0, 0, 0
     state = static = None
     cur = None

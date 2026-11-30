@@ -1,6 +1,6 @@
 {
   "name": "@crystalfront/headless",
-  "version": "0.9.16-ML",
+  "version": "0.9.17-ML",
   "private": true,
   "type": "module",
   "scripts": {

@@ -146,7 +146,9 @@ export class NeuralBotPlayer {
     this.lastDecision = tick;
     A.workerAutopilot(this.engine, match, seat);
     const obs = O.observe(match, seat, this.os3!, { z: 0, cap: TRAIN_MAX_TICKS });
-    const masks = A.computeMasks(match, seat, { scoutSlot: this.policy3!.model.scoutSlot });
+    // v4 MaskOpts also takes scoutLock (meta scoutLock; v3 always locks), hence the untyped options object
+    const mopts = { scoutSlot: this.policy3!.model.scoutSlot, scoutLock: (this.policy3!.model as unknown as N4.NeuralModel).scoutLock };
+    const masks = A.computeMasks(match, seat, mopts);
     this.pending = true;
     this.policy3!.decide(obs, this.staticGrid, masks).then((d) => {
       this.pending = false;
