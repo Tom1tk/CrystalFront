@@ -1,0 +1,60 @@
+{
+ "cycles": [
+  {
+   "cycle": 1,
+   "main": "checkpoints/v2/r2-main/cycle_1.pt",
+   "exploiter": "checkpoints/v2/r2-x1/final.pt",
+   "exploiter_win_rate": 0.59375,
+   "games": 32
+  },
+  {
+   "cycle": 2,
+   "main": "checkpoints/v2/r2-main/cycle_2.pt",
+   "exploiter": "checkpoints/v2/r2-x2/final.pt",
+   "exploiter_win_rate": 0.46875,
+   "games": 32
+  }
+ ],
+ "forced": [
+  {
+   "cycle": 1,
+   "bot": "backdoor",
+   "z": 23,
+   "exploiter": "checkpoints/v2/r2-f1-backdoor/final.pt",
+   "win_rate": 0.0,
+   "games": 32,
+   "fidelity": 0.1875,
+   "pass": false
+  },
+  {
+   "cycle": 1,
+   "bot": "flank",
+   "z": 27,
+   "exploiter": "checkpoints/v2/r2-f1-flank/final.pt",
+   "win_rate": 0.0,
+   "games": 32,
+   "fidelity": 0,
+   "pass": false
+  },
+  {
+   "cycle": 2,
+   "bot": "backdoor",
+   "z": 23,
+   "exploiter": "checkpoints/v2/r2-f2-backdoor/final.pt",
+   "win_rate": 0.0,
+   "games": 32,
+   "fidelity": 0.1875,
+   "pass": false
+  },
+  {
+   "cycle": 2,
+   "bot": "flank",
+   "z": 27,
+   "exploiter": "checkpoints/v2/r2-f2-flank/final.pt",
+   "win_rate": 0.0,
+   "games": 32,
+   "fidelity": 0,
+   "pass": false
+  }
+ ]
+}

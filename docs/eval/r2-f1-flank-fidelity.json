@@ -1,0 +1,265 @@
+{
+ "strategy": "flank",
+ "seat": "policy",
+ "games": 20,
+ "rate": 0,
+ "pass": false,
+ "perGame": [
+  {
+   "replayId": "1795903700368-v2-1-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "glimmerfen",
+   "side": "red",
+   "result": "loss",
+   "hit": false
+  },
+  {
+   "replayId": "1795903703024-v2-0-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "glimmerfen",
+   "side": "blue",
+   "result": "loss",
+   "hit": false
+  },
+  {
+   "replayId": "1795903714323-v2-0-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "glimmerfen",
+   "side": "blue",
+   "result": "loss",
+   "hit": false
+  },
+  {
+   "replayId": "1795903715060-v2-1-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "glimmerfen",
+   "side": "red",
+   "result": "loss",
+   "hit": false
+  },
+  {
+   "replayId": "1795903720705-v2-0-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "hollow-crown",
+   "side": "blue",
+   "result": "loss",
+   "hit": false
+  },
+  {
+   "replayId": "1795903723007-v2-1-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "basalt-run",
+   "side": "red",
+   "result": "loss",
+   "hit": null
+  },
+  {
+   "replayId": "1795903724243-v2-1-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "saltmarsh",
+   "side": "red",
+   "result": "loss",
+   "hit": false
+  },
+  {
+   "replayId": "1795903725444-v2-0-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "basalt-run",
+   "side": "blue",
+   "result": "loss",
+   "hit": null
+  },
+  {
+   "replayId": "1795903726405-v2-1-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "twin-spires",
+   "side": "red",
+   "result": "loss",
+   "hit": null
+  },
+  {
+   "replayId": "1795903727923-v2-0-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "basalt-run",
+   "side": "blue",
+   "result": "loss",
+   "hit": null
+  },
+  {
+   "replayId": "1795903727934-v2-0-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "ironreed",
+   "side": "blue",
+   "result": "loss",
+   "hit": false
+  },
+  {
+   "replayId": "1795903728452-v2-0-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "hollow-crown",
+   "side": "blue",
+   "result": "loss",
+   "hit": false
+  },
+  {
+   "replayId": "1795903729737-v2-1-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "cinder-flats",
+   "side": "red",
+   "result": "loss",
+   "hit": false
+  },
+  {
+   "replayId": "1795903730253-v2-0-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "saltmarsh",
+   "side": "blue",
+   "result": "loss",
+   "hit": false
+  },
+  {
+   "replayId": "1795903730760-v2-1-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "basalt-run",
+   "side": "red",
+   "result": "loss",
+   "hit": null
+  },
+  {
+   "replayId": "1795903731297-v2-1-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "ironreed",
+   "side": "red",
+   "result": "loss",
+   "hit": false
+  },
+  {
+   "replayId": "1795903731830-v2-0-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "twin-spires",
+   "side": "blue",
+   "result": "loss",
+   "hit": null
+  },
+  {
+   "replayId": "1795903733422-v2-0-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "ironreed",
+   "side": "blue",
+   "result": "loss",
+   "hit": false
+  },
+  {
+   "replayId": "1795903737450-v2-1-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "shardfall",
+   "side": "red",
+   "result": "loss",
+   "hit": null
+  },
+  {
+   "replayId": "1795903737957-v2-1-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "cinder-flats",
+   "side": "red",
+   "result": "loss",
+   "hit": false
+  },
+  {
+   "replayId": "1795903740767-v2-0-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "cinder-flats",
+   "side": "blue",
+   "result": "loss",
+   "hit": false
+  },
+  {
+   "replayId": "1795903744001-v2-1-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "twin-spires",
+   "side": "red",
+   "result": "loss",
+   "hit": null
+  },
+  {
+   "replayId": "1795903746076-v2-1-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "ironreed",
+   "side": "red",
+   "result": "loss",
+   "hit": false
+  },
+  {
+   "replayId": "1795903747401-v2-0-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "shardfall",
+   "side": "blue",
+   "result": "loss",
+   "hit": null
+  },
+  {
+   "replayId": "1795903747742-v2-1-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "hollow-crown",
+   "side": "red",
+   "result": "loss",
+   "hit": false
+  },
+  {
+   "replayId": "1795903751460-v2-0-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "twin-spires",
+   "side": "blue",
+   "result": "loss",
+   "hit": null
+  },
+  {
+   "replayId": "1795903753011-v2-0-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "shardfall",
+   "side": "blue",
+   "result": "loss",
+   "hit": null
+  },
+  {
+   "replayId": "1795903752972-v2-0-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "cinder-flats",
+   "side": "blue",
+   "result": "loss",
+   "hit": false
+  },
+  {
+   "replayId": "1795903765254-v2-1-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "shardfall",
+   "side": "red",
+   "result": "loss",
+   "hit": null
+  },
+  {
+   "replayId": "1795903766125-v2-1-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "saltmarsh",
+   "side": "red",
+   "result": "loss",
+   "hit": false
+  },
+  {
+   "replayId": "1795903771794-v2-1-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "hollow-crown",
+   "side": "red",
+   "result": "loss",
+   "hit": false
+  },
+  {
+   "replayId": "1795903776768-v2-0-0",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "map": "saltmarsh",
+   "side": "blue",
+   "result": "loss",
+   "hit": false
+  }
+ ]
+}

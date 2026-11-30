@@ -1,0 +1,842 @@
+{
+ "checkpoint": "/root/CrystalFront-train/checkpoints/v2/r2-f1-flank/final.pt",
+ "greedy": false,
+ "seeds": 2,
+ "seconds": 167,
+ "opponents": {
+  "ckpt:checkpoints/v2/r2-main/cycle_1.pt": {
+   "n": 32,
+   "win": 0,
+   "loss": 32,
+   "draw": 0,
+   "win_ci": [
+    0.0,
+    0.1071827150573635
+   ],
+   "loss_ci": [
+    0.8928172849426366,
+    1.0
+   ],
+   "draw_ci": [
+    0.0,
+    0.1071827150573635
+   ],
+   "ticks": 5620.09375,
+   "winTypes": {},
+   "maps": {
+    "basalt-run": {
+     "n": 4,
+     "win": 0,
+     "loss": 4,
+     "draw": 0,
+     "win_ci": [
+      0.0,
+      0.48990002040399916
+     ],
+     "loss_ci": [
+      0.5100999795960008,
+      1.0
+     ],
+     "draw_ci": [
+      0.0,
+      0.48990002040399916
+     ],
+     "ticks": 5267.25,
+     "winTypes": {}
+    },
+    "cinder-flats": {
+     "n": 4,
+     "win": 0,
+     "loss": 4,
+     "draw": 0,
+     "win_ci": [
+      0.0,
+      0.48990002040399916
+     ],
+     "loss_ci": [
+      0.5100999795960008,
+      1.0
+     ],
+     "draw_ci": [
+      0.0,
+      0.48990002040399916
+     ],
+     "ticks": 5770.25,
+     "winTypes": {}
+    },
+    "glimmerfen": {
+     "n": 4,
+     "win": 0,
+     "loss": 4,
+     "draw": 0,
+     "win_ci": [
+      0.0,
+      0.48990002040399916
+     ],
+     "loss_ci": [
+      0.5100999795960008,
+      1.0
+     ],
+     "draw_ci": [
+      0.0,
+      0.48990002040399916
+     ],
+     "ticks": 4655.25,
+     "winTypes": {}
+    },
+    "hollow-crown": {
+     "n": 4,
+     "win": 0,
+     "loss": 4,
+     "draw": 0,
+     "win_ci": [
+      0.0,
+      0.48990002040399916
+     ],
+     "loss_ci": [
+      0.5100999795960008,
+      1.0
+     ],
+     "draw_ci": [
+      0.0,
+      0.48990002040399916
+     ],
+     "ticks": 5832.5,
+     "winTypes": {}
+    },
+    "ironreed": {
+     "n": 4,
+     "win": 0,
+     "loss": 4,
+     "draw": 0,
+     "win_ci": [
+      0.0,
+      0.48990002040399916
+     ],
+     "loss_ci": [
+      0.5100999795960008,
+      1.0
+     ],
+     "draw_ci": [
+      0.0,
+      0.48990002040399916
+     ],
+     "ticks": 5554.5,
+     "winTypes": {}
+    },
+    "saltmarsh": {
+     "n": 4,
+     "win": 0,
+     "loss": 4,
+     "draw": 0,
+     "win_ci": [
+      0.0,
+      0.48990002040399916
+     ],
+     "loss_ci": [
+      0.5100999795960008,
+      1.0
+     ],
+     "draw_ci": [
+      0.0,
+      0.48990002040399916
+     ],
+     "ticks": 6075.5,
+     "winTypes": {}
+    },
+    "shardfall": {
+     "n": 4,
+     "win": 0,
+     "loss": 4,
+     "draw": 0,
+     "win_ci": [
+      0.0,
+      0.48990002040399916
+     ],
+     "loss_ci": [
+      0.5100999795960008,
+      1.0
+     ],
+     "draw_ci": [
+      0.0,
+      0.48990002040399916
+     ],
+     "ticks": 6116.25,
+     "winTypes": {}
+    },
+    "twin-spires": {
+     "n": 4,
+     "win": 0,
+     "loss": 4,
+     "draw": 0,
+     "win_ci": [
+      0.0,
+      0.48990002040399916
+     ],
+     "loss_ci": [
+      0.5100999795960008,
+      1.0
+     ],
+     "draw_ci": [
+      0.0,
+      0.48990002040399916
+     ],
+     "ticks": 5689.25,
+     "winTypes": {}
+    }
+   },
+   "sides": {
+    "blue": {
+     "n": 16,
+     "win": 0,
+     "loss": 16,
+     "draw": 0,
+     "win_ci": [
+      0.0,
+      0.19361341827271994
+     ],
+     "loss_ci": [
+      0.8063865817272802,
+      1.0
+     ],
+     "draw_ci": [
+      0.0,
+      0.19361341827271994
+     ],
+     "ticks": 5594.6875,
+     "winTypes": {}
+    },
+    "red": {
+     "n": 16,
+     "win": 0,
+     "loss": 16,
+     "draw": 0,
+     "win_ci": [
+      0.0,
+      0.19361341827271994
+     ],
+     "loss_ci": [
+      0.8063865817272802,
+      1.0
+     ],
+     "draw_ci": [
+      0.0,
+      0.19361341827271994
+     ],
+     "ticks": 5645.5,
+     "winTypes": {}
+    }
+   }
+  }
+ },
+ "games": [
+  {
+   "seed": 226241612,
+   "map": "glimmerfen",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "red",
+   "result": "loss",
+   "winType": "control",
+   "ticks": 4320,
+   "stats": {
+    "decisions": 540,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 453,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903700368-v2-1-0"
+  },
+  {
+   "seed": 847826553,
+   "map": "glimmerfen",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "blue",
+   "result": "loss",
+   "winType": "control",
+   "ticks": 4452,
+   "stats": {
+    "decisions": 557,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 375,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903703024-v2-0-0"
+  },
+  {
+   "seed": 226241612,
+   "map": "glimmerfen",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "blue",
+   "result": "loss",
+   "winType": "control",
+   "ticks": 4911,
+   "stats": {
+    "decisions": 614,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 402,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903714323-v2-0-0"
+  },
+  {
+   "seed": 847826553,
+   "map": "glimmerfen",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "red",
+   "result": "loss",
+   "winType": "control",
+   "ticks": 4938,
+   "stats": {
+    "decisions": 618,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 440,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903715060-v2-1-0"
+  },
+  {
+   "seed": 226241612,
+   "map": "hollow-crown",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "blue",
+   "result": "loss",
+   "winType": "combat",
+   "ticks": 5099,
+   "stats": {
+    "decisions": 638,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 422,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903720705-v2-0-0"
+  },
+  {
+   "seed": 847826553,
+   "map": "basalt-run",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "red",
+   "result": "loss",
+   "winType": "control",
+   "ticks": 5163,
+   "stats": {
+    "decisions": 646,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 462,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903723007-v2-1-0"
+  },
+  {
+   "seed": 847826553,
+   "map": "saltmarsh",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "red",
+   "result": "loss",
+   "winType": "combat",
+   "ticks": 5186,
+   "stats": {
+    "decisions": 649,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 535,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903724243-v2-1-0"
+  },
+  {
+   "seed": 847826553,
+   "map": "basalt-run",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "blue",
+   "result": "loss",
+   "winType": "control",
+   "ticks": 5215,
+   "stats": {
+    "decisions": 652,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 499,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903725444-v2-0-0"
+  },
+  {
+   "seed": 226241612,
+   "map": "twin-spires",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "red",
+   "result": "loss",
+   "winType": "combat",
+   "ticks": 5236,
+   "stats": {
+    "decisions": 655,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 426,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903726405-v2-1-0"
+  },
+  {
+   "seed": 226241612,
+   "map": "basalt-run",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "blue",
+   "result": "loss",
+   "winType": "control",
+   "ticks": 5282,
+   "stats": {
+    "decisions": 661,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 428,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903727923-v2-0-0"
+  },
+  {
+   "seed": 847826553,
+   "map": "ironreed",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "blue",
+   "result": "loss",
+   "winType": "combat",
+   "ticks": 5285,
+   "stats": {
+    "decisions": 661,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 284,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903727934-v2-0-0"
+  },
+  {
+   "seed": 847826553,
+   "map": "hollow-crown",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "blue",
+   "result": "loss",
+   "winType": "combat",
+   "ticks": 5310,
+   "stats": {
+    "decisions": 664,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 375,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903728452-v2-0-0"
+  },
+  {
+   "seed": 847826553,
+   "map": "cinder-flats",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "red",
+   "result": "loss",
+   "winType": "combat",
+   "ticks": 5364,
+   "stats": {
+    "decisions": 671,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 413,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903729737-v2-1-0"
+  },
+  {
+   "seed": 847826553,
+   "map": "saltmarsh",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "blue",
+   "result": "loss",
+   "winType": "combat",
+   "ticks": 5388,
+   "stats": {
+    "decisions": 674,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 503,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903730253-v2-0-0"
+  },
+  {
+   "seed": 226241612,
+   "map": "basalt-run",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "red",
+   "result": "loss",
+   "winType": "control",
+   "ticks": 5409,
+   "stats": {
+    "decisions": 677,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 353,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903730760-v2-1-0"
+  },
+  {
+   "seed": 226241612,
+   "map": "ironreed",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "red",
+   "result": "loss",
+   "winType": "combat",
+   "ticks": 5412,
+   "stats": {
+    "decisions": 677,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 398,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903731297-v2-1-0"
+  },
+  {
+   "seed": 226241612,
+   "map": "twin-spires",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "blue",
+   "result": "loss",
+   "winType": "combat",
+   "ticks": 5436,
+   "stats": {
+    "decisions": 680,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 368,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903731830-v2-0-0"
+  },
+  {
+   "seed": 226241612,
+   "map": "ironreed",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "blue",
+   "result": "loss",
+   "winType": "combat",
+   "ticks": 5525,
+   "stats": {
+    "decisions": 691,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 392,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903733422-v2-0-0"
+  },
+  {
+   "seed": 847826553,
+   "map": "shardfall",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "red",
+   "result": "loss",
+   "winType": "combat",
+   "ticks": 5676,
+   "stats": {
+    "decisions": 710,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 236,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903737450-v2-1-0"
+  },
+  {
+   "seed": 226241612,
+   "map": "cinder-flats",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "red",
+   "result": "loss",
+   "winType": "combat",
+   "ticks": 5698,
+   "stats": {
+    "decisions": 713,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 407,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903737957-v2-1-0"
+  },
+  {
+   "seed": 847826553,
+   "map": "cinder-flats",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "blue",
+   "result": "loss",
+   "winType": "combat",
+   "ticks": 5801,
+   "stats": {
+    "decisions": 726,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 343,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903740767-v2-0-0"
+  },
+  {
+   "seed": 847826553,
+   "map": "twin-spires",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "red",
+   "result": "loss",
+   "winType": "combat",
+   "ticks": 5922,
+   "stats": {
+    "decisions": 741,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 444,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903744001-v2-1-0"
+  },
+  {
+   "seed": 847826553,
+   "map": "ironreed",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "red",
+   "result": "loss",
+   "winType": "combat",
+   "ticks": 5996,
+   "stats": {
+    "decisions": 750,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 380,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903746076-v2-1-0"
+  },
+  {
+   "seed": 226241612,
+   "map": "shardfall",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "blue",
+   "result": "loss",
+   "winType": "combat",
+   "ticks": 6043,
+   "stats": {
+    "decisions": 756,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 511,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903747401-v2-0-0"
+  },
+  {
+   "seed": 226241612,
+   "map": "hollow-crown",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "red",
+   "result": "loss",
+   "winType": "combat",
+   "ticks": 6050,
+   "stats": {
+    "decisions": 757,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 492,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903747742-v2-1-0"
+  },
+  {
+   "seed": 847826553,
+   "map": "twin-spires",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "blue",
+   "result": "loss",
+   "winType": "combat",
+   "ticks": 6163,
+   "stats": {
+    "decisions": 771,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 441,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903751460-v2-0-0"
+  },
+  {
+   "seed": 847826553,
+   "map": "shardfall",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "blue",
+   "result": "loss",
+   "winType": "combat",
+   "ticks": 6221,
+   "stats": {
+    "decisions": 778,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 373,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903753011-v2-0-0"
+  },
+  {
+   "seed": 226241612,
+   "map": "cinder-flats",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "blue",
+   "result": "loss",
+   "winType": "combat",
+   "ticks": 6218,
+   "stats": {
+    "decisions": 778,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 447,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903752972-v2-0-0"
+  },
+  {
+   "seed": 226241612,
+   "map": "shardfall",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "red",
+   "result": "loss",
+   "winType": "combat",
+   "ticks": 6525,
+   "stats": {
+    "decisions": 816,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 543,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903765254-v2-1-0"
+  },
+  {
+   "seed": 226241612,
+   "map": "saltmarsh",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "red",
+   "result": "loss",
+   "winType": "combat",
+   "ticks": 6562,
+   "stats": {
+    "decisions": 821,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 341,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903766125-v2-1-0"
+  },
+  {
+   "seed": 847826553,
+   "map": "hollow-crown",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "red",
+   "result": "loss",
+   "winType": "combat",
+   "ticks": 6871,
+   "stats": {
+    "decisions": 859,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 630,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903771794-v2-1-0"
+  },
+  {
+   "seed": 226241612,
+   "map": "saltmarsh",
+   "opp": "ckpt:checkpoints/v2/r2-main/cycle_1.pt",
+   "side": "blue",
+   "result": "loss",
+   "winType": "combat",
+   "ticks": 7166,
+   "stats": {
+    "decisions": 896,
+    "econIneffective": 0,
+    "armyIneffective": 0,
+    "autopilot": 595,
+    "contested": 0,
+    "illegal": 0,
+    "botErrors": 0
+   },
+   "replayId": "1795903776768-v2-0-0"
+  }
+ ]
+}
